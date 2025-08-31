@@ -1,0 +1,233 @@
+@import url('https://www.google.com/search?q=https://fonts.googleapis.com/css2%3Ffamily%3DInter:wght%40400%3B600%3B700%3B800%26display%3Dswap');
+
+body {
+font-family: 'Inter', sans-serif;
+background-color: #111827;
+color: #fff;
+}
+
+.container {
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+min-height: 100vh;
+padding: 1rem;
+}
+
+.card {
+max-width: 64rem;
+width: 100%;
+background-color: #1f2937;
+border-radius: 1rem;
+box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+padding: 2rem;
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 2rem;
+border: 1px solid #374151;
+}
+
+.title {
+font-size: 3rem;
+font-weight: 800;
+background-image: linear-gradient(to right, #60a5fa, #a855f7);
+background-clip: text;
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+text-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.user-id {
+font-size: 0.875rem;
+color: #9ca3af;
+margin-top: 0.5rem;
+}
+
+.user-id-text {
+font-family: monospace;
+background-color: #374151;
+padding: 0.25rem 0.5rem;
+border-radius: 0.375rem;
+color: #d1d5db;
+}
+
+.video-grid {
+display: grid;
+grid-template-columns: 1fr;
+gap: 1.5rem;
+width: 100%;
+}
+
+@media (min-width: 768px) {
+.video-grid {
+grid-template-columns: 1fr 1fr;
+}
+}
+
+.video-container {
+position: relative;
+border-radius: 0.75rem;
+overflow: hidden;
+box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+aspect-ratio: 16/9;
+background-color: #0d1117;
+border: 1px solid #374151;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+
+.video-placeholder {
+position: absolute;
+color: #9ca3af;
+font-size: 1.125rem;
+transition: color 0.3s;
+}
+
+.video-container:hover .video-placeholder {
+color: #60a5fa;
+}
+
+.remote-video-container:hover .video-placeholder {
+color: #a855f7;
+}
+
+.video {
+width: 100%;
+height: 100%;
+object-fit: cover;
+transition: opacity 0.3s;
+}
+
+.hidden {
+opacity: 0;
+}
+
+.message-box {
+width: 100%;
+text-align: center;
+}
+
+.message-text {
+color: #fcd34d;
+padding: 0.75rem;
+border-radius: 0.75rem;
+background-color: rgba(146, 64, 14, 0.3);
+border: 1px solid #b45309;
+box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.06);
+animation: fade-in 0.5s ease-out;
+}
+
+.controls {
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 1rem;
+width: 100%;
+justify-content: center;
+}
+
+@media (min-width: 640px) {
+.controls {
+flex-direction: row;
+gap: 1rem;
+}
+}
+
+.input-field {
+width: 100%;
+flex: 1;
+padding: 0.75rem 1.25rem;
+border-radius: 9999px;
+border: 1px solid #4b5563;
+background-color: #374151;
+color: #fff;
+transition: all 0.3s;
+box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.input-field:focus {
+outline: none;
+border: 2px solid #3b82f6;
+}
+
+.button-group {
+display: flex;
+gap: 0.5rem;
+width: 100%;
+justify-content: center;
+}
+
+@media (min-width: 640px) {
+.button-group {
+width: auto;
+}
+}
+
+.button {
+padding: 0.75rem 2rem;
+border-radius: 9999px;
+font-weight: 600;
+font-size: 1.125rem;
+transition-property: transform;
+transition-duration: 0.3s;
+transform: scale(1);
+box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.button:hover {
+transform: scale(1.05);
+}
+
+.button:disabled {
+opacity: 0.5;
+box-shadow: none;
+}
+
+.create-button {
+background-image: linear-gradient(to right, #10b981, #059669);
+color: white;
+animation: pulse-once 1s ease-in-out;
+}
+
+.join-button {
+background-image: linear-gradient(to right, #3b82f6, #4f46e5);
+color: white;
+}
+
+.copy-link-button {
+background-image: linear-gradient(to right, #a855f7, #ec4899);
+color: white;
+}
+
+.hang-up-button {
+background-image: linear-gradient(to right, #ef4444, #e11d48);
+color: white;
+}
+
+.note {
+margin-top: 1rem;
+font-size: 0.875rem;
+color: #6b7280;
+text-align: center;
+}
+
+/* Animations */
+@keyframes pulse {
+0%, 100% { opacity: 1; }
+50% { opacity: .5; }
+}
+
+@keyframes fade-in {
+from { opacity: 0; transform: translateY(-10px); }
+to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulse-once {
+0% { transform: scale(0.95); opacity: 0.7; }
+50% { transform: scale(1); opacity: 1; }
+100% { transform: scale(1); opacity: 1; }
+}
